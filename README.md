@@ -82,6 +82,10 @@ This bot is specifically tailored for the structure of the website `https://pprd
 
 Feel free to fork this repository, make changes, and create pull requests. Your contributions are appreciated!
 
+## Related Projects:
+
+- [Perfecture](https://perfecture.fr) : alertes quand un créneau de RDV préfecture se libère
+
 ## License:
 
 Please refer to the `LICENSE` file in the repository.
